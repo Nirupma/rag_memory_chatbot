@@ -47,8 +47,7 @@ A memory component
 to maintain context across multiple turns of conversation
 
 User Input
-     │
-     ▼
+     ↓
 ConversationChain
      │
      ├── Memory
@@ -57,11 +56,9 @@ ConversationChain
      ├── Prompt Template
      │
      └── LLM
-            │
-            ▼
+            ↓
        AI Response
-            │
-            ▼
+            ↓
      Save to Memory
 
 ConversationChain + ConversationSummaryBufferMemory is one of the easiest ways to build a chatbot that remembers long 
